@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>STUDENT REGISTRATION FORM</h1>
+   <form>
+    <fieldset>
+        <legend>personal information</legend>
+        <label for="name">name</label>
+        <input type="text" id="name" placeholder="enter your name"><br>
+        <label for="email">email</label>
+        <input type="text" id="email" placeholder="enter your email"><br>
+        <label for="mobile">mobile</label>
+        <input type="text" id="mobile" placeholder="enter your mobile"><br>
+        <label for="colour">select your favourite colour</label>
+        <input type="color" id="mobile" placeholder="enter your mobile"><br>
+    </fieldset>
+    <fieldset>
+        <legend>address details</legend>
+        <label for="line1">line1</label>
+        <textarea  id="line1" rows="4"></textarea>
+        <label for="city">city</label>
+        <select  id="city">
+            <option>delhi</option>
+            <option>banagaluru</option>
+        </select>
+        <label for="country">country</label>
+        <select  id="country">
+            <option>india</option>
+            <option>china</option>
+        </select>
+
+    </fieldset>
+    <label for="course">course</label>
+    <select  id="course">
+        <optgroup label="frontend">
+            <option>html</option>
+            <option>css</option>
+            <option>js</option>  
+        </optgroup>
+         <optgroup label="backend">
+            <option>nodejs</option>
+            <option>expressjs</option>
+            <option>mongodb</option>  
+        </optgroup>
+    </select>
+    <button>Submit Form</button>
+    
+   </form>
+    
+</body>
+</html>
